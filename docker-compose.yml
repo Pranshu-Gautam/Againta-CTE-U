@@ -1,0 +1,57 @@
+# One documented command for a local run:
+#
+#   docker compose up --build
+#
+# Both services are real. Set REGISTRY_MODE=fixture in .env for the controlled
+# demo; the default is live ClinicalTrials.gov.
+#
+# Verified end to end: both images build, `docker compose up` starts them, and
+# a controlled-demo run completes against the containerised backend.
+#
+# If a rebuild produces surprising behaviour, build the backend with
+# `--no-cache`. A cached layer from an earlier Dockerfile left an editable
+# install at /app that shadowed the real package at /srv, and the container
+# silently served months-old code.
+#
+# Deliberately absent: databases, caches, queues, reverse proxies, orchestrators.
+# This prototype keeps state in memory. See docs/role-alignment.md.
+
+name: cte-agent
+
+services:
+  backend:
+    build:
+      context: ./backend
+    env_file:
+      # Optional so a fresh clone can still `docker compose config`.
+      # Copy .env.example to .env before an actual run.
+      - path: .env
+        required: false
+    environment:
+      - CORS_ALLOW_ORIGINS=http://localhost:3000
+      # Passed through from .env when set; live is the default.
+      - REGISTRY_MODE=${REGISTRY_MODE:-live}
+      - FIXTURE_DIR=/srv/demo/fixtures
+    volumes:
+      # The image is built from ./backend, so the synthetic studies at the
+      # repository root are not in it. Mounted read-only rather than copied:
+      # a demo fixture is data, and baking it into the service image would
+      # ship demo content in every deployment of the real thing.
+      - ./demo/fixtures:/srv/demo/fixtures:ro
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+
+  frontend:
+    build:
+      context: ./frontend
+    environment:
+      - NEXT_PUBLIC_API_BASE_URL=http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend

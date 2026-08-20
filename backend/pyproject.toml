@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cte-agent-backend"
+version = "0.1.0"
+description = "Clinical Trial Eligibility Agent - bounded, evidence-driven agent runtime and CTE domain logic"
+# No `readme` field. Hatchling refuses a path outside the package directory,
+# and the real README belongs at the repository root rather than duplicated
+# here. Caught by the first container build, which failed on it.
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+# Runtime dependencies for the served backend and provider integrations.
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "httpx>=0.27",
+    "openai>=1.55",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.7",
+    "mypy>=1.13",
+]
+# Async tests drive coroutines through asyncio.run, and HTTP is stubbed with
+# httpx's built-in MockTransport, so neither pytest-asyncio nor respx is
+# needed. That keeps the deterministic suite runnable with pytest, pydantic,
+# and httpx alone.
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]

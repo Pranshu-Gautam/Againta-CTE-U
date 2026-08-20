@@ -1,0 +1,75 @@
+{
+  "scenario": "A-strong-shortlist",
+  "captured_at": "2026-08-20T07:32:18.393096Z",
+  "registry_mode": "fixture",
+  "model": "gpt-5.6-terra",
+  "status": "COMPLETED",
+  "trajectory": [
+    "SEARCH_TRIALS",
+    "INSPECT_TRIALS",
+    "ASK_USER",
+    "FINISH"
+  ],
+  "actions": [
+    {
+      "step": 1,
+      "action": "SEARCH_TRIALS",
+      "decision_summary": "Search for recruiting breast-cancer trials in Denmark that could fit her non-metastatic hormone-receptor-positive disease.",
+      "result_summary": "6 matches, 6 returned, 6 new",
+      "duration_ms": 3.3249999999999997,
+      "blocked": false
+    },
+    {
+      "step": 2,
+      "action": "INSPECT_TRIALS",
+      "decision_summary": "Inspect the two disease- and treatment-relevant trials before considering less specific options.",
+      "result_summary": "2 inspected, 2 assessed, 1 new question raised, 1 question withheld",
+      "duration_ms": 17204.591,
+      "blocked": false
+    },
+    {
+      "step": 3,
+      "action": "ASK_USER",
+      "decision_summary": "Clarify the recent blood-count values needed to assess one otherwise plausible trial.",
+      "result_summary": "Do you have recent blood-test results for absolute neutrophil count, hemoglobin, and platelets (or can your oncology team confirm that they meet the study’s required bone-marrow thresholds)?",
+      "duration_ms": 1.018,
+      "blocked": false
+    },
+    {
+      "step": 4,
+      "action": "FINISH",
+      "decision_summary": "The two disease- and location-matched trials have been assessed, and the remaining blood-count uncertainty was already asked.",
+      "result_summary": "2 candidate trials to discuss with your doctor",
+      "duration_ms": 1.0230000000000001,
+      "blocked": false
+    }
+  ],
+  "searches": 1,
+  "clarifications": 1,
+  "trials_discovered": 6,
+  "trials_inspected": 2,
+  "hard_rejects": 0,
+  "semantic_evaluations": 2,
+  "avoided_model_calls": 0,
+  "duplicates_blocked": 0,
+  "assessments_invalidated": 0,
+  "failures": 0,
+  "model_calls": 8,
+  "input_tokens": 11395,
+  "output_tokens": 3233,
+  "elapsed_ms": 3728.1260999734513,
+  "shortlist": [
+    {
+      "nct_id": "NCT09000001",
+      "classification": "POSSIBLY_ELIGIBLE",
+      "title": "Extended Adjuvant Endocrine Therapy After Tamoxifen in Postmenopausal Women (SYNTHETIC DEMO RECORD)",
+      "synthetic": true
+    },
+    {
+      "nct_id": "NCT09000002",
+      "classification": "POSSIBLY_ELIGIBLE",
+      "title": "Antibody-Drug Conjugate in HER2-Low Breast Cancer (SYNTHETIC DEMO RECORD)",
+      "synthetic": true
+    }
+  ]
+}

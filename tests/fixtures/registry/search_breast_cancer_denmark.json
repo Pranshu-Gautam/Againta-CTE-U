@@ -1,0 +1,88 @@
+{
+  "totalCount": 31,
+  "nextPageToken": "NF0g5JGDNjA",
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04512345",
+          "briefTitle": "Trastuzumab Deruxtecan in HER2-Positive Early Breast Cancer"
+        },
+        "statusModule": { "overallStatus": "RECRUITING" },
+        "designModule": { "phases": ["PHASE2"] },
+        "conditionsModule": { "conditions": ["Breast Cancer", "HER2-positive Breast Cancer"] },
+        "descriptionModule": {
+          "briefSummary": "This study evaluates trastuzumab deruxtecan in participants with HER2-positive early breast cancer who have completed prior systemic therapy."
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": "Rigshospitalet",
+              "city": "Copenhagen",
+              "country": "Denmark",
+              "status": "RECRUITING",
+              "geoPoint": { "lat": 55.6959, "lon": 12.5655 }
+            },
+            {
+              "facility": "Aarhus University Hospital",
+              "city": "Aarhus",
+              "country": "Denmark",
+              "status": "RECRUITING",
+              "geoPoint": { "lat": 56.1629, "lon": 10.2039 }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05123456",
+          "briefTitle": "Endocrine Therapy After Tamoxifen in Postmenopausal Women"
+        },
+        "statusModule": { "overallStatus": "RECRUITING" },
+        "designModule": { "phases": ["PHASE3"] },
+        "conditionsModule": { "conditions": ["Breast Cancer"] },
+        "descriptionModule": {
+          "briefSummary": "A randomised study of extended endocrine therapy in postmenopausal women with hormone-receptor-positive breast cancer previously treated with tamoxifen."
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": "Odense University Hospital",
+              "city": "Odense",
+              "state": "Southern Denmark",
+              "country": "Denmark",
+              "status": "RECRUITING",
+              "geoPoint": { "lat": 55.3959, "lon": 10.3883 }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06001122",
+          "briefTitle": "Exercise Intervention During Adjuvant Breast Cancer Treatment"
+        },
+        "statusModule": { "overallStatus": "RECRUITING" },
+        "designModule": { "phases": ["NA"] },
+        "conditionsModule": { "conditions": ["Breast Cancer", "Quality of Life"] },
+        "descriptionModule": {
+          "briefSummary": "A supervised exercise programme for participants receiving adjuvant treatment for breast cancer."
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": "Herlev Hospital",
+              "city": "Herlev",
+              "country": "Denmark",
+              "status": "RECRUITING"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

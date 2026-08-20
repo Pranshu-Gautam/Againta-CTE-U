@@ -1,0 +1,45 @@
+{
+  "totalCount": 3,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04512345",
+          "briefTitle": "Trastuzumab Deruxtecan in HER2-Positive Early Breast Cancer"
+        },
+        "statusModule": { "overallStatus": "RECRUITING" },
+        "designModule": { "phases": ["PHASE2"] },
+        "conditionsModule": { "conditions": ["Breast Cancer"] },
+        "contactsLocationsModule": { "locations": [] }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03999888",
+          "briefTitle": "A Study That Finished Enrolling Some Time Ago"
+        },
+        "statusModule": { "overallStatus": "COMPLETED" },
+        "designModule": { "phases": ["PHASE3"] },
+        "conditionsModule": { "conditions": ["Breast Cancer"] },
+        "contactsLocationsModule": { "locations": [] }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "briefTitle": "A Record With No Registry Identifier"
+        },
+        "statusModule": { "overallStatus": "RECRUITING" },
+        "conditionsModule": { "conditions": ["Breast Cancer"] }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": { "nctId": "NCT02777666" },
+        "statusModule": { "overallStatus": "RECRUITING" },
+        "conditionsModule": { "conditions": ["Breast Cancer"] }
+      }
+    }
+  ]
+}

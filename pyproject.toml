@@ -1,0 +1,49 @@
+# Repository-wide tool configuration.
+#
+# This file deliberately declares no [project] table. The installable Python
+# package lives in backend/pyproject.toml. Keeping tool config at the root lets
+# pytest, ruff and mypy see backend/, tests/ and scripts/ as one tree.
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+# So `pytest` works from a fresh clone without `pip install -e backend` first.
+pythonpath = ["backend", "."]
+addopts = "-q --strict-markers"
+markers = [
+    "unit: deterministic invariant tests",
+    "behavior: agent behavioral / adversarial tests",
+    "integration: tests crossing an adapter boundary",
+    "live: hits the real ClinicalTrials.gov API; skipped unless CTE_LIVE_REGISTRY=1",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["frontend", "docs/reference"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = [
+    # PEP 695 type parameters. `Generic[...]` reads fine and these are the
+    # load-bearing runtime contracts; rewriting their signatures for syntax
+    # alone is risk without benefit.
+    "UP046",
+    "UP047",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# `Depends(...)` in a default is how FastAPI declares dependencies. Moving the
+# call into the body would mean hand-resolving what the framework resolves.
+"backend/app/api/*.py" = ["B008"]
+# En dashes and non-breaking spaces are the input, not a typo: this module and
+# its tests exist to normalize exactly those characters out of registry text.
+"backend/app/trials/eligibility_parser.py" = ["RUF001"]
+"tests/unit/test_eligibility_parser.py" = ["RUF001"]
+
+[tool.mypy]
+python_version = "3.12"
+mypy_path = "backend"
+packages = ["app"]
+strict = true
+warn_unreachable = true

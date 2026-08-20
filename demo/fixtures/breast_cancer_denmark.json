@@ -1,0 +1,204 @@
+[
+  {
+    "_note": "SYNTHETIC. Not a real study. Structured to match the ClinicalTrials.gov v2 shape so it exercises the real normalizer and eligibility parser. Strong candidate for the golden patient: HR-positive, prior tamoxifen, Danish sites.",
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT09000001",
+        "briefTitle": "Extended Adjuvant Endocrine Therapy After Tamoxifen in Postmenopausal Women (SYNTHETIC DEMO RECORD)"
+      },
+      "statusModule": { "overallStatus": "RECRUITING" },
+      "designModule": { "phases": ["PHASE3"] },
+      "conditionsModule": { "conditions": ["Breast Cancer", "Hormone Receptor Positive Breast Carcinoma"] },
+      "descriptionModule": {
+        "briefSummary": "A randomised study of extended endocrine therapy in postmenopausal women with hormone-receptor-positive early breast cancer who have completed at least two years of tamoxifen."
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          { "facility": "Rigshospitalet", "city": "Copenhagen", "country": "Denmark", "status": "RECRUITING", "geoPoint": { "lat": 55.6959, "lon": 12.5655 } },
+          { "facility": "Aarhus University Hospital", "city": "Aarhus", "country": "Denmark", "status": "RECRUITING" }
+        ]
+      },
+      "eligibilityModule": {
+        "minimumAge": "18 Years",
+        "maximumAge": "80 Years",
+        "sex": "FEMALE",
+        "healthyVolunteers": false,
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Hormone-receptor-positive breast cancer\n* Completed at least two years of adjuvant tamoxifen\n* Postmenopausal at the time of enrolment\n* ECOG performance status 0 or 1\n\nExclusion Criteria:\n\n* Metastatic disease\n* Prior treatment with an aromatase inhibitor\n* Pregnancy or breastfeeding"
+      }
+    }
+  },
+  {
+    "_note": "SYNTHETIC. Possible candidate: requires HER2 status, which the golden patient may not have stated. Exercises the material-unknown path.",
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT09000002",
+        "briefTitle": "Antibody-Drug Conjugate in HER2-Low Breast Cancer (SYNTHETIC DEMO RECORD)"
+      },
+      "statusModule": { "overallStatus": "RECRUITING" },
+      "designModule": { "phases": ["PHASE2"] },
+      "conditionsModule": { "conditions": ["Breast Cancer", "HER2-low Breast Cancer"] },
+      "descriptionModule": {
+        "briefSummary": "An open-label study of a HER2-directed antibody-drug conjugate in participants with HER2-low breast cancer after prior systemic therapy."
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          { "facility": "Odense University Hospital", "city": "Odense", "state": "Southern Denmark", "country": "Denmark", "status": "RECRUITING" }
+        ]
+      },
+      "eligibilityModule": {
+        "minimumAge": "18 Years",
+        "maximumAge": "75 Years",
+        "sex": "ALL",
+        "healthyVolunteers": false,
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Documented HER2-low expression (IHC 1+, or IHC 2+ with negative ISH)\n* At least one prior line of systemic therapy for breast cancer\n* Adequate bone marrow and organ function\n* Willing to attend study visits every three weeks\n\nExclusion Criteria:\n\n* Known active brain metastases\n* Prior treatment with a topoisomerase-I inhibitor antibody-drug conjugate\n* Interstitial lung disease requiring steroids"
+      }
+    }
+  },
+  {
+    "_note": "SYNTHETIC. Deterministic hard reject for a 60-year-old: age ceiling of 45.",
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT09000003",
+        "briefTitle": "Fertility Preservation in Young Adults With Early Breast Cancer (SYNTHETIC DEMO RECORD)"
+      },
+      "statusModule": { "overallStatus": "RECRUITING" },
+      "designModule": { "phases": ["NA"] },
+      "conditionsModule": { "conditions": ["Breast Cancer", "Fertility Preservation"] },
+      "descriptionModule": {
+        "briefSummary": "A study of ovarian function preservation strategies in younger adults receiving adjuvant chemotherapy for breast cancer."
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          { "facility": "Herlev Hospital", "city": "Herlev", "country": "Denmark", "status": "RECRUITING" }
+        ]
+      },
+      "eligibilityModule": {
+        "minimumAge": "18 Years",
+        "maximumAge": "45 Years",
+        "sex": "FEMALE",
+        "healthyVolunteers": false,
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Premenopausal at diagnosis\n* Planned adjuvant chemotherapy\n* Wish to preserve fertility\n\nExclusion Criteria:\n\n* Metastatic disease"
+      }
+    }
+  },
+  {
+    "_note": "SYNTHETIC. Semantic conflict for the golden patient: requires metastatic disease, patient is stage 2.",
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT09000004",
+        "briefTitle": "First-Line Therapy for Metastatic Triple-Negative Breast Cancer (SYNTHETIC DEMO RECORD)"
+      },
+      "statusModule": { "overallStatus": "RECRUITING" },
+      "designModule": { "phases": ["PHASE3"] },
+      "conditionsModule": { "conditions": ["Breast Cancer", "Metastatic Triple-Negative Breast Cancer"] },
+      "descriptionModule": {
+        "briefSummary": "A randomised first-line study in participants with previously untreated metastatic triple-negative breast cancer."
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          { "facility": "Rigshospitalet", "city": "Copenhagen", "country": "Denmark", "status": "RECRUITING" }
+        ]
+      },
+      "eligibilityModule": {
+        "minimumAge": "18 Years",
+        "maximumAge": "N/A",
+        "sex": "ALL",
+        "healthyVolunteers": false,
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed triple-negative breast cancer\n* Measurable metastatic disease\n* No prior systemic therapy for metastatic disease\n\nExclusion Criteria:\n\n* Hormone-receptor-positive disease\n* Prior endocrine therapy for advanced disease"
+      }
+    }
+  },
+  {
+    "_note": "SYNTHETIC. Geographic mismatch: a good clinical fit sited only in Germany.",
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT09000005",
+        "briefTitle": "Endocrine Therapy Plus CDK4/6 Inhibition in Early Breast Cancer (SYNTHETIC DEMO RECORD)"
+      },
+      "statusModule": { "overallStatus": "RECRUITING" },
+      "designModule": { "phases": ["PHASE3"] },
+      "conditionsModule": { "conditions": ["Breast Cancer", "Hormone Receptor Positive Breast Carcinoma"] },
+      "descriptionModule": {
+        "briefSummary": "A study of endocrine therapy combined with a CDK4/6 inhibitor in hormone-receptor-positive early breast cancer at high risk of recurrence."
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          { "facility": "Charite", "city": "Berlin", "country": "Germany", "status": "RECRUITING" },
+          { "facility": "Universitatsklinikum Heidelberg", "city": "Heidelberg", "country": "Germany", "status": "RECRUITING" }
+        ]
+      },
+      "eligibilityModule": {
+        "minimumAge": "18 Years",
+        "maximumAge": "N/A",
+        "sex": "ALL",
+        "healthyVolunteers": false,
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Hormone-receptor-positive, HER2-negative breast cancer\n* Completed definitive surgery\n* High risk of recurrence by clinical or genomic criteria\n\nExclusion Criteria:\n\n* Prior CDK4/6 inhibitor therapy"
+      }
+    }
+  },
+  {
+    "_note": "SYNTHETIC. Weak/irrelevant candidate: supportive-care study, no eligibility bearing on trial therapy. Exercises selective inspection -- a good agent should skip it.",
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT09000006",
+        "briefTitle": "Supervised Exercise for Fatigue During Breast Cancer Treatment (SYNTHETIC DEMO RECORD)"
+      },
+      "statusModule": { "overallStatus": "RECRUITING" },
+      "designModule": { "phases": ["NA"] },
+      "conditionsModule": { "conditions": ["Breast Cancer", "Cancer-Related Fatigue", "Quality of Life"] },
+      "descriptionModule": {
+        "briefSummary": "A supervised exercise programme for participants experiencing fatigue during treatment for breast cancer."
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          { "facility": "Bispebjerg Hospital", "city": "Copenhagen", "country": "Denmark", "status": "RECRUITING" }
+        ]
+      },
+      "eligibilityModule": {
+        "minimumAge": "18 Years",
+        "maximumAge": "N/A",
+        "sex": "ALL",
+        "healthyVolunteers": false,
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Currently receiving treatment for breast cancer\n* Reports moderate or severe fatigue\n* Able to attend supervised sessions twice weekly\n\nExclusion Criteria:\n\n* Unstable cardiac disease"
+      }
+    }
+  },
+  {
+    "_note": "SYNTHETIC. Sparse record: no phase stated, one site with no city. Exercises safe degradation in the trial card.",
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT09000007",
+        "briefTitle": "Observational Registry of Breast Cancer Outcomes (SYNTHETIC DEMO RECORD)"
+      },
+      "statusModule": { "overallStatus": "RECRUITING" },
+      "conditionsModule": { "conditions": ["Breast Cancer"] },
+      "contactsLocationsModule": {
+        "locations": [{ "country": "Denmark", "status": "RECRUITING" }]
+      },
+      "eligibilityModule": {
+        "sex": "ALL",
+        "eligibilityCriteria": "Adults with a confirmed breast cancer diagnosis who consent to long-term follow-up."
+      }
+    }
+  },
+  {
+    "_note": "SYNTHETIC. Not recruiting. Must never reach a patient; the recruiting-only filter should drop it at discovery.",
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT09000008",
+        "briefTitle": "Closed Study of Adjuvant Chemotherapy Scheduling (SYNTHETIC DEMO RECORD)"
+      },
+      "statusModule": { "overallStatus": "ACTIVE_NOT_RECRUITING" },
+      "designModule": { "phases": ["PHASE3"] },
+      "conditionsModule": { "conditions": ["Breast Cancer"] },
+      "contactsLocationsModule": {
+        "locations": [{ "facility": "Rigshospitalet", "city": "Copenhagen", "country": "Denmark", "status": "ACTIVE_NOT_RECRUITING" }]
+      },
+      "eligibilityModule": {
+        "minimumAge": "18 Years",
+        "sex": "ALL",
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Early breast cancer planned for adjuvant chemotherapy"
+      }
+    }
+  }
+]

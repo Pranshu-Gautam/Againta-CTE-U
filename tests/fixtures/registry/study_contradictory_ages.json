@@ -1,0 +1,18 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT08880001",
+      "briefTitle": "A Study With Inverted Age Bounds"
+    },
+    "statusModule": { "overallStatus": "RECRUITING" },
+    "designModule": { "phases": ["PHASE1", "PHASE2"] },
+    "conditionsModule": { "conditions": ["Breast Cancer"] },
+    "contactsLocationsModule": { "locations": [] },
+    "eligibilityModule": {
+      "minimumAge": "70 Years",
+      "maximumAge": "40 Years",
+      "sex": "ALL",
+      "eligibilityCriteria": ""
+    }
+  }
+}

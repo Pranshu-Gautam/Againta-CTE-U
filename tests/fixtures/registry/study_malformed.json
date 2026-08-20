@@ -1,0 +1,30 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07654321",
+      "briefTitle": "A Study Whose Registry Record Is A Mess"
+    },
+    "statusModule": { "overallStatus": "ENROLLING_SOON" },
+    "designModule": { "phases": ["PHASE_SEVEN"] },
+    "conditionsModule": { "conditions": ["Breast Cancer", null, 42] },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Somewhere General",
+          "city": "Copenhagen",
+          "country": "Denmark",
+          "status": "ACTIVELY_RECRUITING",
+          "geoPoint": { "lat": 999.0, "lon": 12.5655 }
+        },
+        "not-an-object"
+      ]
+    },
+    "eligibilityModule": {
+      "minimumAge": "eighteen years",
+      "maximumAge": "N/A",
+      "sex": "WOMEN",
+      "healthyVolunteers": "unknown",
+      "eligibilityCriteria": "Patients must have a confirmed diagnosis and be able to attend study visits."
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "scenario": "B2-clarification-answered",
+  "captured_at": "2026-08-20T07:35:56.602874Z",
+  "registry_mode": "fixture",
+  "model": "gpt-5.6-terra",
+  "status": "AWAITING_USER",
+  "trajectory": [
+    "SEARCH_TRIALS",
+    "INSPECT_TRIALS",
+    "INSPECT_TRIALS",
+    "ASK_USER",
+    "ASK_USER"
+  ],
+  "actions": [
+    {
+      "step": 1,
+      "action": "SEARCH_TRIALS",
+      "decision_summary": "Search for recruiting breast cancer trials in Denmark before narrowing by treatment details.",
+      "result_summary": "6 matches, 6 returned, 6 new",
+      "duration_ms": 2.0010000000000003,
+      "blocked": false
+    },
+    {
+      "step": 2,
+      "action": "INSPECT_TRIALS",
+      "decision_summary": "Inspect the trials most plausibly relevant to a woman on long-term endocrine therapy after chemotherapy, plus the broad registry option.",
+      "result_summary": "4 inspected, 4 assessed, 18 new questions raised",
+      "duration_ms": 45285.181000000004,
+      "blocked": false
+    },
+    {
+      "step": 3,
+      "action": "INSPECT_TRIALS",
+      "decision_summary": "Inspect the two remaining Denmark-based breast cancer trials to determine whether either fits her age and current hormone-treatment setting.",
+      "result_summary": "2 inspected, 1 assessed, 1 model call avoided, 2 new questions raised",
+      "duration_ms": 4150.5830000000005,
+      "blocked": false
+    },
+    {
+      "step": 4,
+      "action": "ASK_USER",
+      "decision_summary": "Clarify the endocrine medication because it is central to the best-fitting adjuvant-treatment trial.",
+      "result_summary": "Do you know the name of your current or previous hormone tablet—particularly whether you have taken tamoxifen for at least two years?",
+      "duration_ms": 0.0,
+      "blocked": false
+    },
+    {
+      "step": 5,
+      "action": "ASK_USER",
+      "decision_summary": "Postmenopausal status is a key remaining eligibility requirement for the adjuvant endocrine-therapy trial.",
+      "result_summary": "Have you gone through menopause (for example, no menstrual periods for at least 12 months), or has your oncology team documented that you are postmenopausal?",
+      "duration_ms": 0.0,
+      "blocked": false
+    }
+  ],
+  "searches": 1,
+  "clarifications": 2,
+  "trials_discovered": 6,
+  "trials_inspected": 6,
+  "hard_rejects": 1,
+  "semantic_evaluations": 6,
+  "avoided_model_calls": 1,
+  "duplicates_blocked": 0,
+  "assessments_invalidated": 0,
+  "failures": 0,
+  "model_calls": 12,
+  "input_tokens": 14131,
+  "output_tokens": 3255,
+  "elapsed_ms": 7955.391399998916,
+  "shortlist": []
+}

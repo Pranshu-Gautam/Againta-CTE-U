@@ -1,0 +1,53 @@
+{
+  "scenario": "C-honest-empty",
+  "captured_at": "2026-08-20T07:36:14.291946Z",
+  "registry_mode": "fixture",
+  "model": "gpt-5.6-terra",
+  "status": "COMPLETED",
+  "trajectory": [
+    "SEARCH_TRIALS",
+    "SEARCH_TRIALS",
+    "FINISH"
+  ],
+  "actions": [
+    {
+      "step": 1,
+      "action": "SEARCH_TRIALS",
+      "decision_summary": "Search for recruiting pancreatic cancer trials in Denmark before pursuing trial-specific details.",
+      "result_summary": "no recruiting trials matched. The query narrowed on advanced, locally advanced, metastatic -- every one of those must appear in a study's text, so a search without them may return results.",
+      "duration_ms": 0.969,
+      "blocked": false
+    },
+    {
+      "step": 2,
+      "action": "SEARCH_TRIALS",
+      "decision_summary": "Broaden the Denmark search because the prior advanced-disease terms overconstrained discovery.",
+      "result_summary": "no recruiting trials matched",
+      "duration_ms": 0.0,
+      "blocked": false
+    },
+    {
+      "step": 3,
+      "action": "FINISH",
+      "decision_summary": "No recruiting pancreatic cancer trials were found in Denmark after broad and stage-specific searches.",
+      "result_summary": "no suitable recruiting trials were found",
+      "duration_ms": 0.0,
+      "blocked": false
+    }
+  ],
+  "searches": 2,
+  "clarifications": 0,
+  "trials_discovered": 0,
+  "trials_inspected": 0,
+  "hard_rejects": 0,
+  "semantic_evaluations": 0,
+  "avoided_model_calls": 0,
+  "duplicates_blocked": 0,
+  "assessments_invalidated": 0,
+  "failures": 0,
+  "model_calls": 4,
+  "input_tokens": 5220,
+  "output_tokens": 1069,
+  "elapsed_ms": 10006.973500014283,
+  "shortlist": []
+}

@@ -1,0 +1,53 @@
+{
+  "scenario": "B1-clarification-asked",
+  "captured_at": "2026-08-20T07:34:05.109572Z",
+  "registry_mode": "fixture",
+  "model": "gpt-5.6-terra",
+  "status": "AWAITING_USER",
+  "trajectory": [
+    "SEARCH_TRIALS",
+    "INSPECT_TRIALS",
+    "ASK_USER"
+  ],
+  "actions": [
+    {
+      "step": 1,
+      "action": "SEARCH_TRIALS",
+      "decision_summary": "Search for recruiting breast cancer trials in Denmark that could fit a patient on ongoing hormone therapy.",
+      "result_summary": "6 matches, 6 returned, 6 new",
+      "duration_ms": 0.0,
+      "blocked": false
+    },
+    {
+      "step": 2,
+      "action": "INSPECT_TRIALS",
+      "decision_summary": "The extended adjuvant endocrine therapy study most closely matches her current long-term hormone treatment.",
+      "result_summary": "1 inspected, 1 assessed, 7 new questions raised",
+      "duration_ms": 14649.357,
+      "blocked": false
+    },
+    {
+      "step": 3,
+      "action": "ASK_USER",
+      "decision_summary": "The leading trial is specifically for extended adjuvant therapy after tamoxifen, so the current and prior hormone-treatment details are most useful now.",
+      "result_summary": "Which hormone therapy tablet are you taking now, and did you previously take tamoxifen for about 3 years after surgery/initial treatment?",
+      "duration_ms": 0.569,
+      "blocked": false
+    }
+  ],
+  "searches": 1,
+  "clarifications": 1,
+  "trials_discovered": 6,
+  "trials_inspected": 1,
+  "hard_rejects": 0,
+  "semantic_evaluations": 1,
+  "avoided_model_calls": 0,
+  "duplicates_blocked": 0,
+  "assessments_invalidated": 0,
+  "failures": 0,
+  "model_calls": 5,
+  "input_tokens": 6054,
+  "output_tokens": 2132,
+  "elapsed_ms": 33854.936999996426,
+  "shortlist": []
+}
